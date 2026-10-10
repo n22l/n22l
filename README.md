@@ -1,8 +1,6 @@
 ## Hi there 👋 
 ### I am Nancy - ✨ Applied AI | Aerospace Intelligence | Cybersecurity ✨ 
 
-**<strong>M.S. Artificial Intelligence Student</strong> – University of Colorado Boulder**
-
 
 ## 🔐 Security Certifications & Credentials
 - **CompTIA Security+**
