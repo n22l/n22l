@@ -1,5 +1,5 @@
 ## Hi there 👋 
-### I am Nancy - ✨ Applied AI | Aerospace Intelligence | Cybersecurity ✨ 
+### I am Nancy - ✨ Applied AI | Cybersecurity ✨ 
 
 
 ## 🔐 Security Certifications & Credentials
