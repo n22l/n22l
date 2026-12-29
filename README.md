@@ -3,10 +3,9 @@
 
 
 ## 🔐 Security Certifications & Credentials
-- **CompTIA Security+**
-- **Certified in Cybersecurity (CC) – ISC2**
-- **Google Cybersecurity Certificate**
-- **IBM Create and Implement Security Controls**
+- **[CompTIA Security+](https://www.credly.com/badges/06f7013a-3aa3-4873-a4d5-0592542fbe76)**
+- **[Certified in Cybersecurity (CC)](https://www.credly.com/badges/44862676-5def-4b6e-ad5e-2a35d50b06c9/linked_in_profile) – ISC2**
+- **[Google Cybersecurity Certificate](https://www.credly.com/badges/a3b4018b-08dc-4a21-b748-d43f9afc03c9/linked_in_profile)**
 
 ## 🤖 AI & Technical Writing Training
 - **WiCyS AI Learning Series**  
