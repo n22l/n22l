@@ -1,5 +1,5 @@
 ## Hi there 👋 
-### I am CL - ✨ Applied AI | Cybersecurity ✨ 
+### I am NL - ✨ Applied AI | Cybersecurity ✨ 
 
 
 ## 🔐 Security Certifications & Credentials
