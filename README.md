@@ -1,5 +1,5 @@
 ## Hi there 👋 
-### I am Nancy - ✨ Applied AI | Cybersecurity ✨ 
+### I am CL - ✨ Applied AI | Cybersecurity ✨ 
 
 
 ## 🔐 Security Certifications & Credentials
