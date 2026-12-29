@@ -15,6 +15,14 @@
 ---
 ## 🔨 Projects
 
+### [AI Research Workflow Cases](https://github.com/n22l/ai-research-workflow-cases)
+
+An individual-led teaching project exploring what AI-assisted research tools can do, how researchers can use them effectively, and what prevents adoption, starting with pharmacometrics.
+
+- **Status:** Educational preview with four lessons, fictional inputs, worked answers, reusable teaching templates, and 16 automated tests.
+- **Learning approach:** Predict a result, inspect the evidence, verify the calculation, change an input, and explain the choice of tool. Includes a complete recorded AI response and a checked example of a missed software-specific caveat.
+- **Evidence limits:** One observed AI case and operator observations, not a general accuracy benchmark or completed learner adoption study. No patient data, dosing guidance, or live clinical evaluation.
+
 ### [Technical Research Engine](https://github.com/n22l/bilingual-space-intelligence)
 
 An independent applied-AI engineering project developing an evidence-grounded research workflow for complex technical subjects, starting with English- and Chinese-language aerospace sources.
